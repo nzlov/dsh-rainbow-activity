@@ -35,6 +35,7 @@ You can also open **Plugins → Add plugin** in the DSH sidebar, enter the npm p
 ```sh
 git clone https://github.com/nzlov/dsh-rainbow-activity.git
 cd dsh-rainbow-activity
+npm install --ignore-scripts --no-package-lock
 npm pack
 ```
 
@@ -55,7 +56,7 @@ npm run build
 npm run check
 ```
 
-Run the build after changing client sources to regenerate `client.js`.
+Run the build after changing client sources or files under `src/` to regenerate the minified runtime files.
 
 Tests reuse a compatible DSH installation. On Linux or macOS, if the project does not already have `node_modules/@deepseek-ai`:
 

@@ -33,6 +33,7 @@ dsh plugin --profile web add 'git+https://github.com/nzlov/dsh-rainbow-activity.
 ```sh
 git clone https://github.com/nzlov/dsh-rainbow-activity.git
 cd dsh-rainbow-activity
+npm install --ignore-scripts --no-package-lock
 npm pack
 ```
 
@@ -55,7 +56,7 @@ npm run build
 npm run check
 ```
 
-修改客户端源码后，用构建命令重新生成 `client.js`。
+修改客户端源码或 `src/` 下的文件后，运行构建命令重新生成压缩后的运行文件。
 
 测试复用兼容的 DSH 安装。以下是在 Linux / macOS 上、项目尚无 `node_modules/@deepseek-ai` 时的准备方式：
 
